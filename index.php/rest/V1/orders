@@ -1,0 +1,78 @@
+{
+ "items": [
+  {
+   "entity_id": 990001,
+   "increment_id": "MUGA-INT-990001",
+   "state": "processing",
+   "status": "processing",
+   "customer_email": "mugalatoogin+victim@wearehackerone.com",
+   "customer_firstname": "INTERNAL",
+   "customer_lastname": "READ-PROOF",
+   "created_at": "2026-12-15 08:44:21",
+   "updated_at": "2026-12-15 08:44:21",
+   "grand_total": 12.34,
+   "base_grand_total": 12.34,
+   "order_currency_code": "USD",
+   "store_id": 1,
+   "weight": 1.0,
+   "billing_address": {
+    "entity_id": 1,
+    "firstname": "INTERNAL",
+    "lastname": "READ-PROOF",
+    "street": [
+     "1 Proof St"
+    ],
+    "city": "Austin",
+    "region": "Texas",
+    "region_code": "TX",
+    "postcode": "78701",
+    "country_id": "US",
+    "telephone": "5550001111",
+    "email": "mugalatoogin+victim@wearehackerone.com"
+   },
+   "items": [
+    {
+     "item_id": 1,
+     "sku": "MUGA-SKU-1",
+     "name": "MUGA-INTERNAL-READ-CANARY",
+     "qty_ordered": 1,
+     "price": 12.34,
+     "row_total": 12.34,
+     "weight": 1.0,
+     "product_type": "simple"
+    }
+   ],
+   "extension_attributes": {
+    "shipping_assignments": [
+     {
+      "shipping": {
+       "address": {
+        "entity_id": 2,
+        "firstname": "INTERNAL",
+        "lastname": "READ-PROOF",
+        "street": [
+         "1 Proof St"
+        ],
+        "city": "Austin",
+        "region": "Texas",
+        "region_code": "TX",
+        "postcode": "78701",
+        "country_id": "US",
+        "telephone": "5550001111",
+        "email": "mugalatoogin+victim@wearehackerone.com"
+       },
+       "method": "flatrate_flatrate"
+      }
+     }
+    ]
+   },
+   "payment": {
+    "method": "checkmo"
+   }
+  }
+ ],
+ "search_criteria": {
+  "filter_groups": []
+ },
+ "total_count": 1
+}
