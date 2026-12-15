@@ -1,0 +1,71 @@
+{
+  "count": 1,
+  "total_count": 1,
+  "current_page": 1,
+  "pages": 1,
+  "per_page": 250,
+  "orders": [
+    {
+      "id": 90210,
+      "number": "R-MUGA-0001",
+      "state": "complete",
+      "payment_state": "paid",
+      "shipment_state": "ready",
+      "email": "mugalatoogin+spree@wearehackerone.com",
+      "currency": "USD",
+      "item_total": "10.00",
+      "total": "12.50",
+      "adjustment_total": "0.00",
+      "shipment_total": "2.50",
+      "payment_total": "12.50",
+      "total_quantity": 1,
+      "created_at": "2026-12-10T10:00:00Z",
+      "updated_at": "2026-12-10T10:05:00Z",
+      "completed_at": "2026-12-10T10:05:00Z",
+      "special_instructions": "MUGA-NOTE-CANARY",
+      "token": "spreetoken90210",
+      "ship_address": {
+        "id": 1,
+        "firstname": "MUGACANARY",
+        "lastname": "Shipaddr",
+        "address1": "731 Market St",
+        "address2": "Ste 200",
+        "city": "San Francisco",
+        "zipcode": "94103",
+        "phone": "4155551212",
+        "company": "MUGA-CO",
+        "state_name": "California",
+        "state": { "id": 1, "name": "California", "abbr": "CA" },
+        "country": { "id": 1, "iso": "US", "iso3": "USA", "name": "United States", "iso_name": "UNITED STATES" }
+      },
+      "bill_address": {
+        "id": 2,
+        "firstname": "MUGACANARY",
+        "lastname": "Billaddr",
+        "address1": "731 Market St",
+        "city": "San Francisco",
+        "zipcode": "94103",
+        "phone": "4155551212",
+        "state_name": "California",
+        "state": { "id": 1, "name": "California", "abbr": "CA" },
+        "country": { "id": 1, "iso": "US", "iso3": "USA", "name": "United States", "iso_name": "UNITED STATES" }
+      },
+      "line_items": [
+        {
+          "id": 501,
+          "quantity": 1,
+          "price": "10.00",
+          "variant_id": 77,
+          "sku": "MUGA-SKU-1",
+          "name": "MUGACANARY Widget",
+          "weight": "1.0",
+          "variant": { "id": 77, "name": "MUGACANARY Widget", "sku": "MUGA-SKU-1", "price": "10.00", "weight": "1.0", "options_text": "" }
+        }
+      ],
+      "shipments": [
+        { "id": 301, "tracking": null, "number": "H-MUGA-1", "state": "ready", "shipping_rates": [], "selected_shipping_rate": { "id": 9, "name": "Standard", "cost": "2.50", "shipping_method_id": 1 } }
+      ],
+      "payments": [ { "id": 401, "amount": "12.50", "state": "completed", "payment_method": { "id": 1, "name": "Check" } } ]
+    }
+  ]
+}
